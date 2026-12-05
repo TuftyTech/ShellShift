@@ -1,0 +1,17 @@
+#profile-title: ShellShift — trojan
+#profile-update-interval: 2
+trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?alpn=http/1.1&fp=chrome&host=apkd964o1oghltghht0l0of.pages.dev&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560&security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Newark%20%C2%B7%20f795248e
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?fp=chrome&security=tls&sni=t07.emfast.top&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20bf6504f6
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?fp=chrome&security=tls&sni=t07.emfast.top&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20ff8bf0f1
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?fp=chrome&security=tls&sni=t06.emfast.top&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20f18bf241
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?fp=chrome&security=tls&sni=t06.emfast.top&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20e61a7242
+trojan://vP%21XvZBNdw.e%2AddSgmH%21@188.114.96.0:2096?alpn=http/1.1&fp=chrome&host=n0q4xprj2d4x4prcq29l8jkczd0.pages.dev&path=%2Ftr%2FlqCTAonDgcErIZylZuNyy%3Fed%3D2560&security=tls&sni=N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%C2%B7%20Toronto%20%C2%B7%20a7278eb8
+trojan://xhl549341@172.64.145.158:443?alpn=h3&fp=chrome&host=tro.baiyi.cloudns.org&path=%2F%3Fed%3D2560&security=tls&sni=tro.baiyi.cloudns.org&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Newark%20%C2%B7%20574031b7
+trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?fp=chrome&security=tls&sni=jpk.wentibuxiaobuda.xyz&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%20b9f10ecc
+trojan://170066c89ef8335b@netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev:443?alpn=http/1.1&fp=chrome&host=netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev&path=%2Ftr%2FaWQNr3waAeiea0mQ1IQHeND0%3Fed%3D2560&security=tls&sni=nEtRa-28e601.rUZgArSiS053GmAIlCoMsaccOunT.WORKERs.DEV&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Newark%20%C2%B7%200886e17c
+trojan://xEhbE00HNW5VWp9eVygofNKR4s0avxok@46.182.24.216:35251?fp=edge&security=tls&sni=edge-k7n4p9w2.secured-by-tenzo.sbs&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%C2%B7%20St%20Petersburg%20%C2%B7%20d7e185f9
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&host=%3Ftelegram---planb_net---planb_net---planb_net---planb_net&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%209c21f3ea
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20705e2451
+trojan://5U7REMJj-c9nDNYgsn7raMt3hPL4YKPm@46.182.24.216:35251?fp=edge&security=tls&sni=edge-k7n4p9w2.secured-by-tenzo.sbs&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%C2%B7%20St%20Petersburg%20%C2%B7%201c65484a
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?fp=chrome&security=tls&sni=t21.emnode.top&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Frankfurt%20am%20Main%20%C2%B7%20a198d6d6
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?fp=chrome&security=tls&sni=t29.emnode.top&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Frankfurt%20am%20Main%20%C2%B7%2010816c30
