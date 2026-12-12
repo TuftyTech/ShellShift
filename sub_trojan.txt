@@ -1,0 +1,13 @@
+#profile-title: ShellShift — trojan
+#profile-update-interval: 2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Frankfurt%20am%20Main%20%C2%B7%202f163551
+trojan://bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w@151.115.101.137:443?fp=chrome&security=tls&sni=static.24ip.me&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%C2%B7%20Warsaw%20%C2%B7%20755e08e1
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20a39b0915
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20564eaae9
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%2051382f4e
+trojan://gkar06wxcx9xu4uw@free.free-host.store:443?fp=chrome&security=tls&sni=free.free-host.store&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%2068ae558b
+trojan://UX82473651@superb-perch.otter826.click:443?fp=chrome&mux=1&security=tls&sni=superb-perch.otter826.click&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20eae90ce3
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20705e2451
+trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20b83b7495
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?fp=chrome&mux=1&security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%C2%B7%20f6bb5fcf
+trojan://UX82473651@185.14.47.138:443?fp=chrome&security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%C2%B7%20bc0762f6
