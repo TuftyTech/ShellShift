@@ -1,0 +1,28 @@
+#profile-title: ShellShift — trojan
+#profile-update-interval: 2
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&security=tls&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Santa%20Clara%20%C2%B7%203f175979
+trojan://UX82473651@logical-kodiak.otter826.click:443?fp=chrome&path=%2F&security=tls&sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%20522df72e
+trojan://UX82473651@logical-kodiak.otter826.click:443?fp=chrome&security=tls&sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%20bd626231
+trojan://UX82473651@94.177.131.173:443?fp=chrome&security=tls&sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%20bfe15354
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Frankfurt%20am%20Main%20%C2%B7%202f163551
+trojan://UX82473651@87.121.33.34:443?fp=chrome&security=tls&sni=liked-doe.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%2035069952
+trojan://UX82473651@liked-doe.otter826.click:443?fp=chrome&security=tls&sni=liked-doe.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%20b05e5286
+trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%20dadb6437
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%205f1f016b
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20913aa1d2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20564eaae9
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%2051382f4e
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%2098505352
+trojan://UX82473651@glad-mallard.otter826.click:443?fp=chrome&security=tls&sni=glad-mallard.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%209f14ea07
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%203e32f029
+trojan://UX82473651@inviting-serval.otter826.click:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%209e84c780
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20a39b0915
+trojan://UX82473651@87.121.33.113:443?fp=chrome&security=tls&sni=glad-mallard.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%C2%B7%20Sydney%20%C2%B7%20f5adc6df
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20705e2451
+trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20b83b7495
+trojan://UX82473651@185.14.47.138:443?fp=chrome&security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%C2%B7%20bc0762f6
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?fp=chrome&security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%C2%B7%20f6bb5fcf
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&host=%3Ftelegram---planb_net---planb_net---planb_net---planb_net&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%209c21f3ea
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%C2%B7%20Toronto%20%C2%B7%2041d3875c
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%204dbcf787
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20ef907d01
