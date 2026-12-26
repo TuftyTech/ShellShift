@@ -1,0 +1,18 @@
+#profile-title: ShellShift — trojan
+#profile-update-interval: 2
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&path=%2F&security=tls&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Santa%20Clara%20%C2%B7%208a93c5dc
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&security=tls&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Santa%20Clara%20%C2%B7%203f175979
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Frankfurt%20am%20Main%20%C2%B7%202f163551
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%2051382f4e
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%205f1f016b
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20564eaae9
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%203e32f029
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%20a39b0915
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%208559c3fb
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%C2%B7%20Los%20Angeles%20%C2%B7%205fff8ba4
+trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20b83b7495
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&path=%2F&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%205487f0c1
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20705e2451
+trojan://123456@34.142.148.208:443?fp=chrome&security=tls&sni=sg.ctt25.uk&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%200ab6d1b7
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%C2%B7%20ef907d01
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%C2%B7%20Tokyo%20%C2%B7%204dbcf787
