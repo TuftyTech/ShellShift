@@ -1,0 +1,13 @@
+#profile-title: ShellShift — trojan
+#profile-update-interval: 2
+trojan://SvCfTrojanbcdd0a945ddc@104.19.58.139:443?alpn=http/1.1&ech=AEX%2BDQBBqAAgACCL0eJOTlaC2YbJW8iTX05Ma%2Byw6GJh1Ko%2FeL70vDENTQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#eea96177
+trojan://SvCfTrojanbcdd0a945ddc@104.25.244.96:443?alpn=http/1.1&ech=AEX%2BDQBBqAAgACCL0eJOTlaC2YbJW8iTX05Ma%2Byw6GJh1Ko%2FeL70vDENTQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#fecfe55f
+trojan://SvCfTrojanbcdd0a945ddc@104.18.4.93:443?alpn=http/1.1&ech=AEX%20DQBBqAAgACCL0eJOTlaC2YbJW8iTX05Ma%20yw6GJh1Ko%2FeL70vDENTQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#6bdd342d
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?alpn=h2&fp=chrome&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&type=grpc#3ca5f985
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?fp=chrome&security=tls&sni=be1.vpnjantit.com&type=tcp#a5400dfd
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?alpn=h2&fp=chrome&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&type=grpc#aff07842
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?fp=chrome&security=tls&sni=be1.vpnjantit.com&type=tcp#d57fb068
+trojan://UX82473651@45.135.228.80:443?fp=chrome&security=tls&sni=faithful-lemming.otter826.click&type=tcp#b83b7495
+trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?fp=chrome&security=tls&sni=216-167-38-175.sslip.io&type=tcp#1dfff835
+trojan://SvCfTrojanbcdd0a945ddc@104.17.37.218:443?alpn=http/1.1&ech=AEX%2BDQBBqAAgACCL0eJOTlaC2YbJW8iTX05Ma%2Byw6GJh1Ko%2FeL70vDENTQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#ab4fadc6
+trojan://SvCfTrojanbcdd0a945ddc@188.114.99.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#f35b2940
